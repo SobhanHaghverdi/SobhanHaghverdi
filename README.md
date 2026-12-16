@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Sobhan Haghverdi
 
 I'm a passionate **Back-End Developer** based in Tehran.
-I specialize in **Node.js**, **TypeScript**, **Fastify**, **Express**, and both **SQL**/**NoSQL** databases (PostgreSQL, MySQL, MongoDB).
+I specialize in **NestJS**, **Node.js**, **TypeScript**, **Fastify**, **Express**, and both **SQL**/**NoSQL** databases (PostgreSQL, MySQL, MongoDB).
 
 I love turning ideas into reliable, scalable backend systems – from building RESTful APIs to integrating complex business logic with clean architecture and well-tested code.
 
@@ -9,8 +9,8 @@ I love turning ideas into reliable, scalable backend systems – from building R
 
 ## 🚀 About Me
 
-- 👨‍💻 Most experienced with: `Node.js`, `TypeScript`, `Fastify`, `MongoDB`, `PostgreSQL`
-- 🌱 Currently exploring **NestJS**
+- 👨‍💻 Most experienced with: `NestJS`, `Node.js`, `TypeScript`, `Fastify`, `MongoDB`, `PostgreSQL`
+- 🌱 Currently exploring **NestJS** in **Expert** level
 - ⚡ Fun fact: I love **refactoring messy code into clean architecture**
 - 🌍 Open to remote/freelance collaboration with international teams
 
@@ -22,6 +22,7 @@ I enjoy working on systems that make life easier, and I'm always open to feedbac
 
 Feel free to reach out or explore my repos!
 
+- 🌏 Portfolio: https://sobhan-haghverdi.vercel.app
 - 💼 LinkedIn: www.linkedin.com/in/sobhan-haghverdi-311927330
 - 📧 Email: sobhanhv.dev@gmail.com  
 
@@ -42,7 +43,7 @@ Feel free to reach out or explore my repos!
 
 ###
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 
 ###
 
